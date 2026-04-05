@@ -1,0 +1,46 @@
+# Data files — never commit raw or processed data
+data/
+
+# Trained model artifacts
+models/
+
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Compressed data archives
+*.zip
+
+# Serialized model files
+*.pkl
+
+# Raw data files
+*.csv
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environment
+venv/
+
+# macOS metadata
+.DS_Store
+
+# AWS resource ARNs and endpoints — contain account ID, never commit
+endpoint.txt
+sns_arn.txt
+role_arn.txt
+layer_arn.txt
+infrastructure/deployment_outputs.json
+
+# Streamlit secrets (local overrides)
+.streamlit/secrets.toml
+
+# Executed notebooks (large, generated artifacts)
+notebooks/*_executed.ipynb
+
+# pytest cache
+.pytest_cache/
